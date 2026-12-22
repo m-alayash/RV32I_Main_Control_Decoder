@@ -1,0 +1,8 @@
+@'
+*.v text eol=lf
+*.md text eol=lf
+Dockerfile text eol=lf
+*.pdf binary
+*.vcd binary
+*.vvp binary
+'@ | Set-Content -Encoding ascii .gitattributes

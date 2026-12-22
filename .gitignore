@@ -1,0 +1,11 @@
+@'
+# Simulation artifacts
+*.vvp
+*.vcd
+*.log
+*.tmp
+
+# Temporary files
+__pycache__/
+*.pyc
+'@ | Set-Content -Encoding ascii .gitignore
